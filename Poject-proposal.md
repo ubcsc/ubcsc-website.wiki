@@ -1,22 +1,19 @@
 ### Welcome to the ubcsc-website wiki!
 
 ### Computer Science Department, University of Buea
-
-## Departmental Site-Project
 22th March 2018
 
 
 ## OVERVIEW
-The Computer science Department has Existed for the past 3 years with no online presence, which does not make a good impression as they are equally trained in this domain. Which has let to the creation of this project aimed at creating an eloquent informative departmental site for the computer science department enabling them to mark an online presence. 
+The Computer science Department has Existed for the past 3 years with no online presence, which does not make a good impression as they are equally trained in this domain. Which has led to the creation of this project aimed at creating an informative departmental site for the computer science department enabling them to mark an online presence. 
 
 ## GOALS
 * Marking an online presence of the computer science department
 * Build a community within the computer Science Department
-* All students are expected to learn  a cross range of tools used throughout this project.
+* All contributors are expected to learn a cross range of tools used throughout this project.
 
 ### SPECIFICATIONS
-The details of the pages the information on them shall are to be  decided. 
-Although not proper project development standards the this shall be discussed in the Planning Phase as seen below. 
+The details of the pages, the information on them shall be  decided. Although, its not a proper project development standard this shall be discussed in the planning phase as seen below. 
 
 ### MILESTONES
 ### 1. Information Gathering
@@ -30,7 +27,7 @@ Although not proper project development standards the this shall be discussed in
 ### 3. Design 
 * Based on Audience reference 1.3
 * Logo Colors To strengthen Identity
-* Mook-ups
+* Mock-ups
 * Template
 ### 4. Development
 * Types of Development
